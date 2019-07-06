@@ -33,10 +33,12 @@ NOTE: this last line is slightly different from the STACK command which is _db.t
 4) Take a note of the number that prints. If it is more than 0, it has collected, however this does not mean the script is currently scraping. Come back some time later that you can be assured there should be more tweets in the collection. Run through 1-3 again, and check to see if there are more tweets.
 
 ### Checking Output File for Handle Specific Issues:
-1) In command, go to the following location.
+In command, go to the following location.
+
    cd /home/bits/twitter-scraper-mongo
 NOTE: this location might be slightly different on your server.
-2) Find what you named your outfile for your project, and look at the last several lines. 
+Find what you named your outfile for your project, and look at the last several lines. 
+
    tail -100 your-out-file.txt
 
 You should see 100 lines of the outfile. This might give you a list of things collected. If things are going without error, you will see something like the following:
