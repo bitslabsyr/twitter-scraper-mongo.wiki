@@ -1,6 +1,8 @@
 # Twitter Scraper Mongo
 
-The twitter-scraper-mongo scraper is a timeline scraper for Twitter handles. We are actively developing and building the twitter-scraper-mongo script. Refer to the following for our most up-to-date documentation.
+The twitter-scraper-mongo scraper is a timeline scraper for Twitter handles. We are actively developing and building the twitter-scraper-mongo script. Refer to the following for our most up-to-date documentation
+
+-[Troubleshooting A Collector](https://github.com/bitslabsyr/twitter-scraper-mongo/wiki/Troubleshooting-A-Twitter-Scraper-Project)
 
 ---
 
