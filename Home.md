@@ -15,14 +15,17 @@ The quickest way to see if your collection has tweets is to check Mongo.
 1. Check Mongo by opening mongo in command.
 
     mongo admin
+
 2. Depending upon Mongo security you may need to log in.
 
     db.auth('username','password')
+
 3. Use the preferred project using and count the tweets  
  
     show dbs
     use <project of interest exactly as it is listed>
     db.TW_cand.count()
+
 NOTE: this last line is slightly different from the STACK command which is _db.tweets.count()_
 4. Take a note of the number that prints. If it is more than 0, it has collected, however this does not mean the script is currently scraping. Come back some time later that you can be assured there should be more tweets in the collection. Run through 1-3 again, and check to see if there are more tweets.
 ---
