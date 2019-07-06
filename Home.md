@@ -35,11 +35,12 @@ NOTE: this last line is slightly different from the STACK command which is _db.t
 ### Checking Output File for Handle Specific Issues:
 In command, go to the following location.
 
-   cd /home/bits/twitter-scraper-mongo
+    cd /home/bits/twitter-scraper-mongo
+
 NOTE: this location might be slightly different on your server.
 Find what you named your outfile for your project, and look at the last several lines. 
 
-   tail -100 your-out-file.txt
+    tail -100 your-out-file.txt
 
 You should see 100 lines of the outfile. This might give you a list of things collected. If things are going without error, you will see something like the following:
 
