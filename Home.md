@@ -5,14 +5,18 @@ The twitter-scraper-mongo scraper is a timeline scraper for Twitter handles. We 
 ##Auditing Running Collections
 ###Check if the twitter scraper script is running
 In command, run the following line:
+
     ps -ef | grep python
 You should see something that looks like the following:
+
     root      6773     1  0 Jun11 ?        00:00:00 sudo python3 main.py <scraper name>.txt
 The quickest way to see if your collection has tweets is to check Mongo.
 ###Check MongoDB
 1. Check Mongo by opening mongo in command.
+
     mongo admin
 2. Depending upon Mongo security you may need to log in.
+
     db.auth('username','password')
 3. Use the preferred project using and count the tweets   
     show dbs
