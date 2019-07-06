@@ -57,7 +57,7 @@ This tells us that we have successfully collected 439 tweets for the handle atta
 
 Also, the last thing in this output file will tell you the last time the log has been written to. If it seems that it has been a while since it was written to, run the following:
 
-    las -lat
+    ls -lat
 This will show all files and attributes (-la) in the current directory sorted (-t). It will give you the last time the file has been written to. If it hasn't been written to for within the past few days, there is likely a problem with the scraper. We suggest checking your twitter app credentials as a starting place.
 
 ---
