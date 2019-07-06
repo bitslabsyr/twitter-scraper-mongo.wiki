@@ -24,7 +24,7 @@ The quickest way to see if your collection has tweets is to check Mongo.
 
    show dbs
 
-   use <project of interest exactly as it is listed>
+   use your_project_name
 
    db.TW_cand.count()
 
