@@ -56,6 +56,7 @@ You should see 100 lines of the outfile. This might give you a list of things co
 This tells us that we have successfully collected 439 tweets for the handle attached to GovBillWeld on the given date time and they were successfully inserted into Mongo. Occasionally you may find errors here. Most often, these errors are affiliated with accounts being deleted, banned by Twitter, or moving to a secured account. In order to check for this, for this example, go to _https://twitter.com/GovBillWeld_ and see if there is an error on the page. If not, then something else is wrong with the handle or the collector.
 
 Also, the last thing in this output file will tell you the last time the log has been written to. If it seems that it has been a while since it was written to, run the following:
+
     las -lat
 This will show all files and attributes (-la) in the current directory sorted (-t). It will give you the last time the file has been written to. If it hasn't been written to for within the past few days, there is likely a problem with the scraper. We suggest checking your twitter app credentials as a starting place.
 
